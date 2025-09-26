@@ -23,7 +23,8 @@ class Main(QtWidgets.QMainWindow):
         globals.ui.txtNamecli.editingFinished.connect(lambda: Customers.capitalizar(globals.ui.txtNamecli.text()))
         globals.ui.txtApelcli.editingFinished.connect(lambda: Customers.capitalizar(globals.ui.txtApelcli.text()))
 
-
+        globals.ui.txtEmailcli.editingFinished.connect(Customers.checkMail)
+        globals.ui.txtMobilcli.editingFinished.connect(Customers.checkMobile)
 
         #functions of buttons
         globals.ui.btnFechaltacli.clicked.connect(Events.openCalendar)
